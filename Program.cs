@@ -12,3 +12,11 @@ else
 {
     Console.WriteLine("no good");
 }
+
+Console.WriteLine("--Test Tracker--");
+
+List<String> testNames = new List<String> {"login","search","checkout","logout"};
+foreach(String name in testNames)
+{
+    Console.WriteLine($"test run : {name}");
+}
